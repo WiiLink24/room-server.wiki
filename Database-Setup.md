@@ -30,7 +30,7 @@ psql -c "CREATE DATABASE database_name OWNER owner;"
 
 On Windows you will need to run the above, but first you will need to find the `psql` binary installed to your system. In the above commands, replace `psql` with the path to your `psql` binary.
 
-## What next?
+## What's next?
 After all the above is complete, you will need to edit line 5 in `config-example.py` with your database credentials and name. Then you will need to rename `config-example.py` to `config.py`.
 
 ```py
