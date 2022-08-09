@@ -16,7 +16,7 @@ To encrypt, simply swap the `-d` (decrypt) flag for `-e` (encrypt).
 
 ## Example Contents
 
-```markup
+```xml
 <Config>
   <ver>399</ver>
   <maint>0</maint>
@@ -40,16 +40,14 @@ To encrypt, simply swap the `-d` (decrypt) flag for `-e` (encrypt).
 
 * `ver` is the same as any other request. If set to 9999, it states that the service has been discontinued and returns an error of 354606.
 * `maint` is a Boolean. If true, it states that the service is under maintenance with an error of 354608.
-* `urX` provides the direct URL to various service types. See [URL Structure](generic-terminology.md#url-structure) for more than this brief synopsis.
+* `urX` provides the direct URL to various service types. See [URL Structure](Generic-Terminology#url-structure) for more than this brief synopsis.
   * `url1` is typically used for static data, such as image assets.
   * `url2` has CGI data.
   * `url3` has static theatre data. As such, it is not used in v512.
 * `eulaver` must be 2 in v512, and 3 in v770. It is unknown if it is recorded.
-* `upddt` is a [DateTime](generic-terminology.md#xml-types). It does not appear to be recorded.
+* `upddt` is a [DateTime](Generic-Terminology#xml-types). It does not appear to be recorded.
 
-{% hint style="info" %}
 The following fields are speciifc to v1025. They are ignored if set in older versions.
-{% endhint %}
 
 * `shopurl` is a direct URL to the encrypted SWF used for the shop. In general, the `esf` file extension denotes an encrypted SWF.
 * `shopkey` is the AES key used to encrypt the shop's SWF.

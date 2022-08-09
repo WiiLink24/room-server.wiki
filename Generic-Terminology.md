@@ -2,7 +2,7 @@ Files within Wii no Ma are rather coherently structured. Within the main app's U
 
 ## URL Structure
 
-As noted in the documentation for [config.bin](config-first.bin.md#example-contents), there are several configurable URL types: `url1`, `url2`, and `url3`.
+As noted in the documentation for [config.bin](Config-(first.bin)#example-contents), there are several configurable URL types: `url1`, `url2`, and `url3`.
 
 `url1` typically refers to normal, non-theater data. This includes things such as room/parade data, movies and their metadata, Concierge Miis, and poster imagery. Nintendo hosted this on Akamai originally, presumably publishing new files occasionally to refresh content.
 
@@ -14,7 +14,7 @@ As noted in the documentation for [config.bin](config-first.bin.md#example-conte
 
 Every request follows this basic form:
 
-```markup
+```xml
 <XMLType>
     <ver>123</ver>
 </XMLType>
