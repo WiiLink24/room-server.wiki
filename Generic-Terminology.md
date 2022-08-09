@@ -1,7 +1,3 @@
-# Generic Terminology
-
-## Files
-
 Files within Wii no Ma are rather coherently structured. Within the main app's U8 archive (content ID `00000026` for v1025), an `xml` subdirectory exists. This contains basic information about every request, and in some cases, additional information. This file format is not very well understood, and thankfully easily worked around with Dolphin's debugging. Presumably this is a way to hint types, verifiable data, and node hierarchy.
 
 ## URL Structure

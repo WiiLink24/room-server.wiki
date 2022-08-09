@@ -1,5 +1,3 @@
-# Flash API
-
 TODO: Write documentation. There are also getter/setters on the objects, and classes outside of the `wiinoma` namespace, such as `wii`.
 
 ## `wiinoma.Vibrate`

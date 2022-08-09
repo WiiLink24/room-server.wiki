@@ -1,5 +1,3 @@
-# Config (first.bin)
-
 ## What is first.bin?
 
 `first.bin` is the file initially requested for configuration pointing to URL types the channel should request.

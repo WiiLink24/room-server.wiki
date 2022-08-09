@@ -1,5 +1,3 @@
-# Common Error Codes
-
 The following is a non-exhaustive list of XML error codes. Contributions are more than welcome. XML errors will always be within the range of 3541xx.
 
 ## Error codes
