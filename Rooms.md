@@ -55,37 +55,37 @@ Rooms can provide multiple menus. Each menu has a different functionality. Note 
     <tr>
       <td>2</td>
       <td>Voting</td>
-      <td><code>enq<code></td>
+      <td><code>enq</code></td>
       <td><code>b</code></td>
     </tr>
     <tr>
       <td>3</td>
       <td>Movie</td>
-      <td><code>mov<code></td>
+      <td><code>mov</code></td>
       <td><code>c</code></td>
     </tr>
     <tr>
       <td>4</td>
       <td>Coupon</td>
-      <td><code>coup<code></td>
+      <td><code>coup</code></td>
       <td><code>d</code></td>
     </tr>
     <tr>
       <td>5</td>
       <td>Link</td>
-      <td><code>link<code></td>
+      <td><code>link</code></td>
       <td><code>h</code></td>
     </tr>
     <tr>
       <td>6</td>
       <td>Picture</td>
-      <td><code>pic<code></td>
+      <td><code>pic</code></td>
       <td><code>i</code></td>
     </tr>
     <tr>
       <td>7</td>
       <td>Movie (unknown)</td>
-      <td><code>mov<code></td>
+      <td><code>mov</code></td>
       <td><code>j</code></td>
     </tr>
   </tbody>
