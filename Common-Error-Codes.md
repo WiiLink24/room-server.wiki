@@ -80,7 +80,7 @@ if (nodeContents == NULL) {
 }
 ```
 
-### Images
+## Images
 Some images are related to [assets](/Assets), and should be debugged differently.
 
 <table>
