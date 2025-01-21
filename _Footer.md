@@ -1,1 +1,1 @@
-_Copyright 2023 WiiLink and its main contributors_
+_Copyright 2025 WiiLink and its main contributors_
