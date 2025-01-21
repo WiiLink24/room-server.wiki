@@ -1,4 +1,10 @@
-TODO: Write documentation. There are also getter/setters on the objects, and classes outside of the `wiinoma` namespace, such as `wii`.
+TODO: Write documentation. There are also getter/setters on the objects, and classes outside of the `wiinoma` namespace, such as `Wii`.
+
+# Encryption
+The SWF is encrypted with AES-128-CBC. Below is an openssl command to encrypt:
+```
+openssl aes-128-cbc -e -in index.swf -out index.esf -K 7fce738e542f0a60fe5d8d8e1e8781af -iv C12CF59B941A4D69B65771E8A8EF96E2
+```
 
 ## `wiinoma.Vibrate`
 
