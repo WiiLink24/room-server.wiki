@@ -57,5 +57,9 @@ The following fields are speciifc to v1025. They are ignored if set in older ver
 * `akaca` is a Boolean. If true, it appears to load `AddTrustExternalCARoot.cer` and `GTEGlRoot.der` to the IOS SSL trust store for requests. This additionally appears to occur for domains matching `.wiinoma.co.jp` and `.ext.wapp.wii.com`.
 * `smpkey` appears to be the key used to encrypt SWFs used for external deliveries, alongside special movies.
   * Its respective IV is `09d4fbfca400c13da01cbf835da3243a`.
-* `fmax` and `bmax` are unknown. They both have been observed to be 10.
+* `fmax` controls the fast forward and rewind buttons in video playback. 
+  * If set to 0, the buttons are disabled.
+  * If set from 1 - 999, the set value are the seconds it fast forwards and rewinds
+* `bmax` controls how much the `/beacon` route is called.
+  * If set to 0, it disables all calls to the route.
 
